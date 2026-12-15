@@ -1,9 +1,9 @@
 class VahrenCli < Formula
   desc "Standalone CLI for Vahren post-quantum encrypted local vaults"
   homepage "https://vahren.rall.digital/"
-  url "https://github.com/ericrall/vahren/releases/download/v0.8.1/vahren-cli-v0.8.1-macos-arm64.tar.gz"
-  version "0.8.1"
-  sha256 "92049969f8cedcd8577353f0c3635e7ea939b4890d9658d2edb878e026f8d5d2"
+  url "https://github.com/ericrall/vahren/releases/download/v0.8.2/vahren-cli-v0.8.2-macos-arm64.tar.gz"
+  version "0.8.2"
+  sha256 "dcde2a6476b8ede572525615c419de909199f145c00edb4101bc58fa5dd52945"
   license "Apache-2.0"
 
   depends_on arch: :arm64
