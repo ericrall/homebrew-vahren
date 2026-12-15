@@ -1,9 +1,9 @@
 class VahrenNode < Formula
   desc "Self-hosted Home Box blind E2EE sync relay and presence node for Vahren"
   homepage "https://vahren.rall.digital/"
-  url "https://github.com/ericrall/vahren/releases/download/v0.5.0/vahren-node-v0.5.0-macos-arm64.tar.gz"
-  version "0.5.0"
-  sha256 "c3bf0dcbdd336a2b9a6842ffe0c658e1a9fcca6762b3c48a86105f452b4834ff"
+  url "https://github.com/ericrall/vahren/releases/download/v0.6.0/vahren-node-v0.6.0-macos-arm64.tar.gz"
+  version "0.6.0"
+  sha256 "6e62f0c10b86d5dbde170730a14c4614b80e12a3f7ec2cbcb31b4ce4d16812b8"
   license "Apache-2.0"
 
   depends_on arch: :arm64
