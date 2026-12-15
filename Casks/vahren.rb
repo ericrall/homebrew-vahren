@@ -1,8 +1,8 @@
 cask "vahren" do
   arch arm: "arm64"
 
-  version "0.7.0"
-  sha256 "1754ce3e9a9c1afdff9f5f3645bb4e16f197ab03698e3421ca30705ff512ecbf"
+  version "0.8.0"
+  sha256 "ebe90935462e3a4e4b1d0b05c8185fb132ebb488ae39f6f65bbc9bd3d2062c0e"
 
   url "https://github.com/ericrall/vahren/releases/download/v#{version}/Vahren-v#{version}-macos-#{arch}.dmg",
       verified: "github.com/ericrall/vahren/"
@@ -15,6 +15,7 @@ cask "vahren" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
 
