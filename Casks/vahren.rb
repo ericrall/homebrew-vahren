@@ -1,8 +1,8 @@
 cask "vahren" do
   arch arm: "arm64"
 
-  version "0.12.0"
-  sha256 "30d498b45472a7b40184bcd47718565a8bd97004b73e19b3c7a893f4d756d64e"
+  version "0.12.1"
+  sha256 "97d226e0935dd3e951f18d1aff8754c6559248b8e5b636171faeb8b7a5a9ce1b"
 
   url "https://github.com/ericrall/vahren/releases/download/v#{version}/Vahren-v#{version}-macos-#{arch}.dmg",
       verified: "github.com/ericrall/vahren/"
