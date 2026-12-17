@@ -3,7 +3,7 @@ class VahrenCli < Formula
   homepage "https://vahren.rall.digital/"
   url "https://github.com/ericrall/vahren/releases/download/v0.13.0/vahren-cli-v0.13.0-macos-arm64.tar.gz"
   version "0.13.0"
-  sha256 "ebc66eca02149270b740079ca0c3d2bf41d442696fa748cfefe9427ddc2d66f9"
+  sha256 "d5eae9346075ba01d48bf83c627d3acbe835f3723e1722eb2c9db8c8117456c1"
   license "Apache-2.0"
 
   depends_on arch: :arm64
