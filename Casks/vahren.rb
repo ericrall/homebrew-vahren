@@ -1,13 +1,13 @@
 cask "vahren" do
   arch arm: "arm64"
 
-  version "0.14.3"
-  sha256 "749023978d70981b0a3b38eaa6b90c138f9c8729539174807e0e264da37b8e71"
+  version "0.15.0"
+  sha256 "09b1cdfc92d7f70dc46e370cebcb217c10e7c2cef4adf966bb247766b8d7e0a4"
 
   url "https://github.com/ericrall/vahren/releases/download/v#{version}/Vahren-v#{version}-macos-#{arch}.dmg",
       verified: "github.com/ericrall/vahren/"
   name "Vahren"
-  desc "Zero-cloud, post-quantum local-first encrypted digital home for macOS"
+  desc "Sovereign local-first Private AI Chat, Ephemeral RAM Chat, and encrypted vault for macOS"
   homepage "https://vahren.rall.digital/"
 
   livecheck do
